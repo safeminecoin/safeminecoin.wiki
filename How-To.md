@@ -1,5 +1,8 @@
 This document can help you to use Safeminecoin
-### Build Node or Seed refer to [Doc](https://github.com/safeminecoin/safeminecoin/tree/master/doc)
+### Build Node ([Doc](https://github.com/safeminecoin/safeminecoin/tree/master/doc))
+  * [Mac OS X Build Instructions](https://github.com/safeminecoin/safeminecoin/blob/master/doc/build-osx.md)
+  * [Unix / Linux Build Instructions](https://github.com/safeminecoin/safeminecoin/blob/master/doc/build-unix.md)
+  * [Windows Build Instructions](https://github.com/safeminecoin/safeminecoin/blob/master/doc/build-windows.md)
 ### Step by step SafeMineCoin Mining : 
 1. Download Wallet on https://www.safeminecoin.org
 2. Install SafeMineCoin-Qt
