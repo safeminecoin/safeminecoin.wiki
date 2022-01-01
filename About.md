@@ -13,7 +13,7 @@ SafeMineCoin is a hybrid PoW/PoS based cryptocurrency.
   * https://luckydogpool.com
   * https://spools.online
   * https://redpool.pl
-  * https://www.murkapool.it
+
 * Exchange
 
 * ANN : https://bitcointalk.org/index.php?topic=5378794.msg58833379#msg58833379
