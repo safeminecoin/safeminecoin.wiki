@@ -62,4 +62,4 @@ make
 sudo make install
 
 
-* Download install.db4.sh in [here](https://github.com/safeminecoin/safeminecoin/blob/master/contrib/install_db4.sh)
+* use file on contrib folder. install.db4.sh in [here](https://github.com/safeminecoin/safeminecoin/blob/master/contrib/install_db4.sh)
