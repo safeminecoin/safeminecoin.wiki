@@ -33,7 +33,7 @@ SafeMineCoin is a hybrid PoW/PoS based cryptocurrency.
   * https://www.murkapool.it
 * Exchange : -
 * ANN : https://bitcointalk.org/index.php?topic=5378794.msg58833379#msg58833379
-* RoadMap : https://github.com/safeminecoin/safeminecoin.org/blob/main/RoadMap.md
+* RoadMap : https://github.com/safeminecoin/safeminecoin/wiki/Roadmap
 * github : https://github.com/safeminecoin/safeminecoin
 * Discord : https://discord.gg/pV5rVwFzE8
 * Telegram : https://t.me/safeminecoin
