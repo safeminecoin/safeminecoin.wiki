@@ -1,1 +1,1 @@
-Safeminecoin @2021
+Safeminecoin @2022
