@@ -1,1 +1,1 @@
-<center>www.safeminecoin.org</center>
+Safeminecoin @2021
