@@ -29,7 +29,7 @@ sudo -i
 
 sudo apt-get update && sudo apt-get upgrade -y 
 
-libboost-all-dev libboost-program-options-dev libminiupnpc-dev libzmq3-dev libprotobuf-dev protobuf-compiler unzip software-properties-common cmake -y
+libboost-all-dev libboost-program-options-dev libminiupnpc-dev libzmq3-dev libprotobuf-dev protobuf-compiler software-properties-common cmake -y
 
 sudo apt-get install libminiupnpc-dev -y
 
