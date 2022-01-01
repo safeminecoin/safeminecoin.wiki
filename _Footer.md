@@ -1,0 +1,1 @@
+<center>www.safeminecoin.org</center>
