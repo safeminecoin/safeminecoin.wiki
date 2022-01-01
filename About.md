@@ -20,3 +20,22 @@ SafeMineCoin is a hybrid PoW/PoS based cryptocurrency.
 	* Masternodes (soon)
 * Target spacing    2 minutes
 * Target timespan   10 minutes
+
+## Safeminecoin.Org
+* Website : https://www.safeminecoin.org
+* Block Explorer : 
+  * https://explorer.safeminecoin.org
+  * https://explorer2.safeminecoin.org
+* Mining Pool : 
+  * https://luckydogpool.com
+  * https://spools.online
+  * https://redpool.pl
+  * https://www.murkapool.it
+* Exchange : -
+* ANN : https://bitcointalk.org/index.php?topic=5378794.msg58833379#msg58833379
+* RoadMap : https://github.com/safeminecoin/safeminecoin.org/blob/main/RoadMap.md
+* github : https://github.com/safeminecoin/safeminecoin
+* Discord : https://discord.gg/pV5rVwFzE8
+* Telegram : https://t.me/safeminecoin
+* Twitter : https://twitter.com/safeminecoin
+* Facebook : https://www.facebook.com/profile.php?id=100076115306177
