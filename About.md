@@ -21,7 +21,7 @@ SafeMineCoin is a hybrid PoW/PoS based cryptocurrency.
 * Twitter : https://twitter.com/safeminecoin
 * Facebook : https://www.facebook.com/profile.php?id=100076115306177
 
-### Coin Specification
+## Coin Specification
 * Algorithm: Scrypt Proof of Work and Proof of Stake, Masternode (soon)
 * Coin Name    Safeminecoin
 * Coin Ticker  SMCN
