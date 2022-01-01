@@ -36,7 +36,7 @@ sudo add-apt-repository ppa:bitcoin/bitcoin #enter
 sudo apt-get update && sudo apt-get install libdb4.8-dev libdb4.8++-dev -y
 
 swapoff -a
-fallocate -l 1G /swapfile  
+fallocate -l 4G /swapfile  
 chown root:root /swapfile  
 chmod 0600 /swapfile  
 sudo bash -c "echo 'vm.swappiness = 10' >> /etc/sysctl.conf"  
