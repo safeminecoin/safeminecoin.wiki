@@ -1,0 +1,1 @@
+This document can help you to use Safeminecoin
