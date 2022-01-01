@@ -14,7 +14,8 @@ SafeMineCoin is a hybrid PoW/PoS based cryptocurrency.
   * https://spools.online
   * https://redpool.pl
   * https://www.murkapool.it
-* Exchange : -
+* Exchange
+
 * ANN : https://bitcointalk.org/index.php?topic=5378794.msg58833379#msg58833379
 * Wiki : https://github.com/safeminecoin/safeminecoin/wiki
 * RoadMap : https://github.com/safeminecoin/safeminecoin/wiki/Roadmap
@@ -23,6 +24,15 @@ SafeMineCoin is a hybrid PoW/PoS based cryptocurrency.
 * Telegram : https://t.me/safeminecoin
 * Twitter : https://twitter.com/safeminecoin
 * Facebook : https://www.facebook.com/profile.php?id=100076115306177
+
+#### Download miner
+* SRBMiner (CPU,AMD GPU) https://github.com/doktor83/SRBMiner-Multi
+* CPUminer Rplant (CPU) https://github.com/rplant8/cpuminer-opt-rplant/releases
+* Xmrig (CPU,AMD/NVIDA GPU) https://github.com/xmrig/xmrig/releases
+* WildRig Multi (AMD GPU) https://github.com/andru-kun/wildrig-multi/releases
+* Cryptodrege (NVIDA GPU) https://cryptodredge.org/get
+* CPUminer ARM (Raspberry) https://github.com/tpruvot/cpuminer-multi/releases
+* CCminer (XAYA) https://github.com/xaya/ccminer/releases/tag/v0.1
 
 ## Coin Specification
 * Algorithm: Scrypt Proof of Work and Proof of Stake, Masternode (soon)
