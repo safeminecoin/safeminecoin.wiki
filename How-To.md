@@ -21,3 +21,11 @@ This document can help you to use Safeminecoin
 6. Staking Started (click Settings --> Unlock Wallet)
 7. Your wallet must remain open to receive the prize. 1 Block = 20 SMCN
 
+### Build SafeMineCoin
+#### Ubuntu 18.04 LTS and Ubuntu 20.04 LTS
+* download [smcn-script](https://github.com/safeminecoin/documentation/releases/download/smcn-script-v1/smcn-build-ubuntu.sh)
+* recommended use linux fresh installer
+* copy this file into root folder
+* make to the executable file with command :
+* chmod +x smcn-build-ubuntu.sh 
+* ./smcn-build-ubuntu.sh
