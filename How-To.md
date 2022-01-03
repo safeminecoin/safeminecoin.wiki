@@ -22,7 +22,7 @@ This document can help you to use Safeminecoin
 7. Your wallet must remain open to receive the prize. 1 Block = 20 SMCN
 
 ### Compile SafeMineCoin
-#### Ubuntu 18.04 LTS and Ubuntu 20.04 LTS
+#### Ubuntu 18.04 LTS or Ubuntu 20.04 LTS
 ##### recommended use linux fresh installer, copy the file into root folder :
 * cd ~
 * wget https://github.com/safeminecoin/documentation/releases/download/smcn-script-v1/smcn-build-ubuntu.sh
