@@ -4,4 +4,4 @@ Don't hesitate to contact. if in this document there are still doubts, or there 
 
 ## Donate SMCN
 * Safeminecoin.Org : SWoE1VL8HAS3fmaUoMoGveSevJXb2Bnvs3
-* SMCN Dev : SYCDJAgBAVqV56BJVRYypWHVdyUzhfho82
+* SMCN Dev : SbKpPQwHeVACWtyab5tGHwsbXrXJ9otH9d
