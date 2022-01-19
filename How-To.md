@@ -31,5 +31,5 @@ This document can help you to use Safeminecoin
 
 ##### if file can't execute. you need intall dos2unix : 
 * apt-get install dos2unix
-* dos2unix smcn-build.ubuntu.sh
+* dos2unix smcn-build-ubuntu.sh
 
