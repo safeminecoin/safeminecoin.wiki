@@ -5,7 +5,6 @@ SafeMineCoin is a hybrid PoW/PoS based cryptocurrency.
 * Website : https://www.safeminecoin.org
 * Block Explorer : 
   * https://explorer.safeminecoin.org
-  * https://explorer2.safeminecoin.org
 * Wallet
   * [PC Window Wallet](https://github.com/safeminecoin/safeminecoin/releases/download/v1.0.0-alpha/smcn-win64-v1.0.0-alpha.zip)
   * [PC Linux Wallet](https://github.com/safeminecoin/safeminecoin/releases/download/v1.0.0-alpha/smcn-linux-v1.0.0-alpha.tar.gz)
@@ -13,9 +12,11 @@ SafeMineCoin is a hybrid PoW/PoS based cryptocurrency.
   * https://luckydogpool.com
   * https://spools.online
   * https://redpool.pl
+  * https://pool.criptomyner.ca
+  * https://murkapool.it
+  * https://fpool.eu
 
 * Exchange
-  * https://ex.udonex.com
   * https://xeggex.com
 
 * ANN : https://bitcointalk.org/index.php?topic=5378794.msg58833379#msg58833379
