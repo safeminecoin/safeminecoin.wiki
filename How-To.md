@@ -25,7 +25,7 @@ This document can help you to use Safeminecoin
 #### Ubuntu 18.04 LTS or Ubuntu 20.04 LTS
 ##### recommended use linux fresh installer, copy the file into root folder :
 * cd ~
-* wget https://github.com/safeminecoin/documentation/releases/download/smcn-script-v1/smcn-build-ubuntu.sh
+* wget https://github.com/safeminecoin/safeminecoin.online/blob/master/smcn-build-ubuntu.sh
 * sudo apt-get update && sudo apt-get install dos2unix
 * chmod +x smcn-build-ubuntu.sh
 * dos2unix smcn-build-ubuntu.sh 
