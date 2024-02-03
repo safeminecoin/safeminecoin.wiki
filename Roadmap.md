@@ -1,4 +1,4 @@
-### The RoadMap 2022
+### The RoadMap 2022 - 2024
 
 ### SMCN 2022 Q1:
 - SafeMineCoin (SMCN) launch
@@ -11,7 +11,7 @@
 - Listed on small Exchange
 - Official Website opened
 
-### SMCN 2022 Q3:
+### SMCN 2024 Q3:
 - Full version update to v2.0.0
 - Added Web/Paper/Android Wallet
 - SMCN Trading started via bot 
